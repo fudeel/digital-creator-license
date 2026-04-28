@@ -1,0 +1,224 @@
+{
+  "meta": {
+    "title": "Digital Creator License — Protect European IT Jobs",
+    "description": "A political movement to create a Digital Creation License for European digital professionals, protecting programmers, designers, and IT workers from unregulated outsourcing and AI disruption."
+  },
+  "nav": {
+    "brand": "DCL Movement",
+    "links": [
+      { "label": "The Problem", "href": "#problem" },
+      { "label": "The Solution", "href": "#solution" },
+      { "label": "How It Works", "href": "#how-it-works" },
+      { "label": "Precedents", "href": "#comparison" }
+    ],
+    "cta": "Join the Movement",
+    "ctaUrl": "https://discord.gg/hFKZK7yhg"
+  },
+  "hero": {
+    "eyebrow": "A Political Initiative for European Digital Creators",
+    "headline": "Protect Your Digital Job Before It Is Too Late",
+    "subheadline": "Programmers, designers, and IT professionals across Europe face an unprecedented threat from unchecked outsourcing and AI. Without a protective law, you work today — but what about tomorrow?",
+    "ctaPrimary": "Join the Movement",
+    "ctaPrimaryUrl": "https://discord.gg/hFKZK7yhg",
+    "ctaSecondary": "Read the Manifesto",
+    "ctaSecondaryHref": "#problem"
+  },
+  "problem": {
+    "eyebrow": "The Crisis",
+    "title": "Your Job Has No Legal Protection",
+    "description": "The entire IT industry faces a critical turning point. Two converging forces are eroding European digital jobs with no legal safeguards in place.",
+    "threats": [
+      {
+        "id": "outsourcing",
+        "icon": "globe",
+        "title": "Unregulated Outsourcing",
+        "description": "Consultancy giants like Accenture, Capgemini, and IBM — along with product companies like Meta — freely move digital work to non-European countries with zero legal barriers."
+      },
+      {
+        "id": "ai",
+        "icon": "cpu",
+        "title": "AI Without Accountability",
+        "description": "AI tools now allow people with no IT background to create code and digital products, disrupting the job market while bypassing professional accountability and European data compliance."
+      },
+      {
+        "id": "nolaw",
+        "icon": "shield",
+        "title": "No Protective Laws Exist",
+        "description": "Unlike taxi drivers, doctors, lawyers, and electricians — digital creators have never fought for professional protection. The result is a sector completely exposed to exploitation."
+      }
+    ]
+  },
+  "solution": {
+    "eyebrow": "The Solution",
+    "title": "The Digital Creation License (DCL)",
+    "description": "A mandatory operational license, exclusively for European citizens, granting the legal right to create, certify, and be accountable for digital products within the European ecosystem.",
+    "professionLabel": "Who It Covers",
+    "professions": [
+      "Software Engineer",
+      "Data Engineer",
+      "AI Engineer",
+      "Digital Designer",
+      "Web Designer",
+      "Digital Product Manager",
+      "Digital Product Owner",
+      "UX / UI Designer",
+      "Frontend Developer",
+      "Backend Developer",
+      "Cloud Engineer",
+      "Cybersecurity Specialist"
+    ],
+    "capabilitiesTitle": "What the DCL Enables",
+    "capabilities": [
+      {
+        "id": "certify",
+        "icon": "pen",
+        "title": "Certify Every Line of Code",
+        "description": "DCL holders can digitally sign and certify code, establishing clear authorship and professional responsibility for every digital creation."
+      },
+      {
+        "id": "compliance",
+        "icon": "check",
+        "title": "Guarantee EU Data Law Compliance",
+        "description": "Only DCL-certified creators can formally certify that a product respects GDPR and all applicable European data regulations."
+      },
+      {
+        "id": "copyright",
+        "icon": "copyright",
+        "title": "Copyright Protection",
+        "description": "DCL holders receive full copyright protections under European law for all digital creations they produce and sign."
+      },
+      {
+        "id": "accountability",
+        "icon": "scale",
+        "title": "Professional Accountability",
+        "description": "Like doctors and lawyers, DCL holders are legally responsible for what they develop — raising the professional standard for the entire industry."
+      }
+    ]
+  },
+  "howItWorks": {
+    "eyebrow": "Mechanics",
+    "title": "How the DCL Operates",
+    "description": "A multi-layered enforcement system ensuring only licensed European creators can contribute to digital products sold or operated in the European Union.",
+    "steps": [
+      {
+        "id": "hiring",
+        "step": "01",
+        "title": "Mandatory Hiring Compliance",
+        "description": "All companies operating in the EU — from global consultancies to local startups — must exclusively hire DCL-certified professionals to write code or create digital assets."
+      },
+      {
+        "id": "auth",
+        "step": "02",
+        "title": "EU Digital Creator Authentication",
+        "description": "In partnership with platforms like GitHub and GitLab, only European citizens holding a valid DCL can authenticate and push code to repositories for EU-bound products."
+      },
+      {
+        "id": "vpn",
+        "step": "03",
+        "title": "VPN Enforcement",
+        "description": "VPN providers operating in the EU must block non-EU IP masking for code repository access, eliminating the primary circumvention route."
+      },
+      {
+        "id": "signature",
+        "step": "04",
+        "title": "Mandatory Code Signatures",
+        "description": "Every commit, deployment, and digital creation requires a valid DCL signature — creating a traceable, auditable chain of professional accountability."
+      }
+    ]
+  },
+  "comparison": {
+    "eyebrow": "Historical Precedents",
+    "title": "Every Profession Fought for Protection. Now It Is Our Turn.",
+    "description": "Throughout history, professional categories lobbied for and obtained protective licenses. They were not handed protection — they fought for it. We must do the same.",
+    "examples": [
+      {
+        "id": "taxi",
+        "profession": "Taxi Drivers",
+        "icon": "car",
+        "insight": "The taxi lobby fought hard and obtained a mandatory operating license. No license, no operating. Their precedent is our blueprint."
+      },
+      {
+        "id": "doctor",
+        "profession": "Medical Doctors",
+        "icon": "cross",
+        "insight": "Even minor cosmetic procedures require a qualified physician. The medical lobby ensured that professional standards protect both practitioners and the public."
+      },
+      {
+        "id": "realestate",
+        "profession": "Real Estate Agents",
+        "icon": "building",
+        "insight": "To sell property, you must hold a valid real estate license. An entire profession is regulated and protected — because they demanded it."
+      },
+      {
+        "id": "lawyer",
+        "profession": "Lawyers",
+        "icon": "scale",
+        "insight": "Legal advice and representation are reserved exclusively for bar-certified lawyers. The legal profession has never compromised on this."
+      },
+      {
+        "id": "electrician",
+        "profession": "Electricians",
+        "icon": "bolt",
+        "insight": "Electrical work on buildings requires a certified electrician. Safety and professional accountability are enshrined in law — why not ours?"
+      },
+      {
+        "id": "restaurant",
+        "profession": "Restaurant Owners",
+        "icon": "utensils",
+        "insight": "Operating a restaurant requires food safety licenses and health certifications. Even the food industry has more professional protection than we do."
+      }
+    ]
+  },
+  "whyNow": {
+    "eyebrow": "Urgency",
+    "title": "Why We Have Never Fought — And Why We Must Start Now",
+    "paragraphs": [
+      "Developers have never fought to protect their jobs because, until recently, there was no existential threat. The culture of open source, the philosophy of the free internet, the romantic notion that code belongs to everyone — these ideals made us collectively complacent.",
+      "Today, the entire IT industry is in a period of massive disruption. Outsourcing has gutted entire teams. AI has democratised creation without professionalising it. And we still operate in a legal vacuum with no conservative laws protecting our livelihoods.",
+      "I acknowledge openly that this movement goes against the philosophy of open code and the freedom behind computing. I will fight alone if I must. But the alternative is to watch an entire generation of European digital professionals be displaced — without a single law ever written to protect them."
+    ]
+  },
+  "communityVoice": {
+    "eyebrow": "Community Response",
+    "title": "What the Community Is Saying",
+    "paragraphs": [
+      "The idea is interesting. Key points I see: stop blindly defending the interests of those who exploit IT workers just to enable job-hopping, and instead do as others have done — create a license, like taxi drivers, a category that decided to speak up and actually obtained something, rather than foolishly defending free markets. Develop a professional pride instead of just writing negative comments on every proposal.",
+      "Ground what we create rather than surrendering to the AI slop that seems to be invading even human minds — people who are now starting to defend AI the same way they once defended capitalism or the idea that entrepreneurs can do whatever they want.",
+      "But are you capable of carrying forward a project like this? Are you writing an initial manifesto to present across different communities? You also need to provide stronger guarantees. Are you seeking capable collaborators, more experienced in these matters, to give the project an adequate framework?"
+    ],
+    "attribution": "Community Member",
+    "context": "Translated from Italian — Response shared in the DCL community discussion"
+  },
+  "cta": {
+    "eyebrow": "Take Action",
+    "title": "This Movement Needs You",
+    "description": "Join the Discord community to discuss, debate, and build the political and legal framework for the Digital Creation License. Every voice counts. Every European digital professional is needed.",
+    "discordUrl": "https://discord.gg/hFKZK7yhg",
+    "primary": "Join the Discord",
+    "disclaimer": "This is a community-driven political initiative, open to all European citizens who believe in protecting professional digital work."
+  },
+  "footer": {
+    "brand": "DCL Movement",
+    "tagline": "Protecting European Digital Creators",
+    "navGroups": [
+      {
+        "title": "The Movement",
+        "links": [
+          { "label": "The Problem", "href": "#problem" },
+          { "label": "The Solution", "href": "#solution" },
+          { "label": "How It Works", "href": "#how-it-works" },
+          { "label": "Precedents", "href": "#comparison" }
+        ]
+      },
+      {
+        "title": "Community",
+        "links": [
+          { "label": "Join Discord", "href": "https://discord.gg/hFKZK7yhg" },
+          { "label": "Why Now?", "href": "#why-now" }
+        ]
+      }
+    ],
+    "legal": "© 2026 Digital Creator License Movement. A political initiative for European citizens.",
+    "disclaimer": "This website represents a political manifesto and citizen initiative. It is not affiliated with any European Union institution."
+  }
+}
