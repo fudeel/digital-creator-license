@@ -1,18 +1,20 @@
-// src/components/layout/MobileMenuToggle.tsx
 'use client';
 
 import { useState } from 'react';
 import Link from 'next/link';
 import { MenuIcon, CloseIcon } from '@/components/ui/Icons';
-import type { Translations } from '@/utils/localization';
+import LanguageSwitcher from '@/components/ui/LanguageSwitcher';
+import type { Translations, Locale } from '@/utils/localization';
 
 interface MobileMenuToggleProps {
   links: Translations['nav']['links'];
   cta: string;
   ctaUrl: string;
+  locale: Locale;
+  onLocaleChange: (locale: Locale) => void;
 }
 
-export default function MobileMenuToggle({ links, cta, ctaUrl }: MobileMenuToggleProps) {
+export default function MobileMenuToggle({ links, cta, ctaUrl, locale, onLocaleChange }: MobileMenuToggleProps) {
   const [isOpen, setIsOpen] = useState(false);
 
   return (
@@ -44,6 +46,9 @@ export default function MobileMenuToggle({ links, cta, ctaUrl }: MobileMenuToggl
                 {link.label}
               </Link>
             ))}
+            <div className="mt-3 px-2">
+              <LanguageSwitcher locale={locale} onChange={(l) => { onLocaleChange(l); setIsOpen(false); }} />
+            </div>
             <a
               href={ctaUrl}
               target="_blank"

@@ -1,0 +1,227 @@
+{
+  "meta": {
+    "title": "Digital Creator License — Protéger les Emplois IT Européens",
+    "description": "Un mouvement politique pour créer une Licence de Création Numérique pour les professionnels numériques européens, protégeant les programmeurs, designers et travailleurs IT de la sous-traitance non réglementée et de l'IA."
+  },
+  "nav": {
+    "brand": "DCL Movement",
+    "links": [
+      { "label": "Le Problème", "href": "#problem" },
+      { "label": "La Solution", "href": "#solution" },
+      { "label": "Comment Ça Marche", "href": "#how-it-works" },
+      { "label": "Précédents", "href": "#comparison" }
+    ],
+    "cta": "Rejoindre le Mouvement",
+    "ctaUrl": "https://discord.gg/hFKZK7yhg"
+  },
+  "hero": {
+    "eyebrow": "Une Initiative Politique pour les Créateurs Numériques Européens",
+    "headline": "Protégez Votre Emploi Numérique Avant Qu'il Soit Trop Tard",
+    "subheadline": "Programmeurs, designers et professionnels IT à travers l'Europe font face à une menace sans précédent de la sous-traitance incontrôlée et de l'IA. Sans loi protectrice, vous travaillez aujourd'hui — mais demain ?",
+    "ctaPrimary": "Rejoindre le Mouvement",
+    "ctaPrimaryUrl": "https://discord.gg/hFKZK7yhg",
+    "ctaSecondary": "Lire le Manifeste",
+    "ctaSecondaryHref": "#problem"
+  },
+  "problem": {
+    "eyebrow": "La Crise",
+    "title": "Votre Emploi N'a Aucune Protection Légale",
+    "description": "L'ensemble de l'industrie IT se trouve à un tournant critique. Deux forces convergentes érodent les emplois numériques européens sans aucune protection légale.",
+    "threats": [
+      {
+        "id": "outsourcing",
+        "icon": "globe",
+        "title": "Sous-traitance Non Réglementée",
+        "description": "Les géants du conseil comme Accenture, Capgemini et IBM — ainsi que des entreprises de produits comme Meta — déplacent librement le travail numérique vers des pays hors d'Europe sans aucune barrière légale."
+      },
+      {
+        "id": "ai",
+        "icon": "cpu",
+        "title": "IA Sans Responsabilité",
+        "description": "Les outils IA permettent désormais à des personnes sans formation IT de créer du code et des produits numériques, perturbant le marché du travail tout en contournant la responsabilité professionnelle et la conformité aux données européennes."
+      },
+      {
+        "id": "nolaw",
+        "icon": "shield",
+        "title": "Aucune Loi Protectrice N'existe",
+        "description": "Contrairement aux chauffeurs de taxi, médecins, avocats et électriciens — les créateurs numériques n'ont jamais lutté pour la protection professionnelle. Le résultat est un secteur entièrement exposé à l'exploitation."
+      }
+    ]
+  },
+  "solution": {
+    "eyebrow": "La Solution",
+    "title": "La Digital Creation License (DCL)",
+    "description": "Une licence opérationnelle obligatoire, exclusivement pour les citoyens européens, accordant le droit légal de créer, certifier et être responsable des produits numériques au sein de l'écosystème européen.",
+    "professionLabel": "Qui Elle Couvre",
+    "professions": [
+      "Ingénieur Logiciel",
+      "Data Engineer",
+      "AI Engineer",
+      "Designer Numérique",
+      "Web Designer",
+      "Digital Product Manager",
+      "Digital Product Owner",
+      "UX / UI Designer",
+      "Développeur Frontend",
+      "Développeur Backend",
+      "Cloud Engineer",
+      "Spécialiste en Cybersécurité"
+    ],
+    "capabilitiesTitle": "Ce que la DCL Permet",
+    "capabilities": [
+      {
+        "id": "certify",
+        "icon": "pen",
+        "title": "Certifier Chaque Ligne de Code",
+        "description": "Les titulaires DCL peuvent signer et certifier numériquement du code, établissant une paternité claire et une responsabilité professionnelle pour chaque création numérique."
+      },
+      {
+        "id": "compliance",
+        "icon": "check",
+        "title": "Garantir la Conformité aux Lois UE sur les Données",
+        "description": "Seuls les créateurs certifiés DCL peuvent attester formellement qu'un produit respecte le RGPD et toutes les réglementations européennes applicables sur les données."
+      },
+      {
+        "id": "copyright",
+        "icon": "copyright",
+        "title": "Protection du Droit d'Auteur",
+        "description": "Les titulaires DCL bénéficient d'une protection complète du droit d'auteur en vertu du droit européen pour toutes les créations numériques qu'ils produisent et signent."
+      },
+      {
+        "id": "accountability",
+        "icon": "scale",
+        "title": "Responsabilité Professionnelle",
+        "description": "Comme les médecins et les avocats, les titulaires DCL sont légalement responsables de ce qu'ils développent — élevant le standard professionnel de toute l'industrie."
+      }
+    ]
+  },
+  "howItWorks": {
+    "eyebrow": "Mécanique",
+    "title": "Comment Fonctionne la DCL",
+    "description": "Un système d'application multi-niveaux garantissant que seuls les créateurs européens agréés peuvent contribuer aux produits numériques vendus ou exploités dans l'Union Européenne.",
+    "steps": [
+      {
+        "id": "hiring",
+        "step": "01",
+        "title": "Conformité Obligatoire à l'Embauche",
+        "description": "Toutes les entreprises opérant dans l'UE — des multinationales aux startups locales — doivent embaucher exclusivement des professionnels certifiés DCL pour écrire du code ou créer des actifs numériques."
+      },
+      {
+        "id": "auth",
+        "step": "02",
+        "title": "Authentification du Créateur Numérique UE",
+        "description": "En partenariat avec des plateformes comme GitHub et GitLab, seuls les citoyens européens détenant une DCL valide peuvent s'authentifier et pousser du code vers des dépôts pour des produits destinés à l'UE."
+      },
+      {
+        "id": "vpn",
+        "step": "03",
+        "title": "Application VPN",
+        "description": "Les fournisseurs VPN opérant dans l'UE doivent bloquer le masquage d'IP non-UE pour l'accès aux dépôts de code, éliminant la principale voie de contournement."
+      },
+      {
+        "id": "signature",
+        "step": "04",
+        "title": "Signatures de Code Obligatoires",
+        "description": "Chaque commit, déploiement et création numérique nécessite une signature DCL valide — créant une chaîne traçable et vérifiable de responsabilité professionnelle."
+      }
+    ]
+  },
+  "comparison": {
+    "eyebrow": "Précédents Historiques",
+    "title": "Chaque Profession a Lutté pour Sa Protection. C'est Notre Tour.",
+    "description": "Tout au long de l'histoire, des catégories professionnelles ont fait du lobbying et obtenu des licences protectrices. La protection ne leur a pas été accordée — ils l'ont conquise. Nous devons faire de même.",
+    "examples": [
+      {
+        "id": "taxi",
+        "profession": "Chauffeurs de Taxi",
+        "icon": "car",
+        "insight": "Le lobby des taxis a lutté dur et obtenu une licence d'exploitation obligatoire. Sans licence, pas d'exploitation. Leur précédent est notre modèle."
+      },
+      {
+        "id": "doctor",
+        "profession": "Médecins",
+        "icon": "cross",
+        "insight": "Même les procédures esthétiques mineures nécessitent un médecin qualifié. Le lobby médical a veillé à ce que les normes professionnelles protègent à la fois les praticiens et le public."
+      },
+      {
+        "id": "realestate",
+        "profession": "Agents Immobiliers",
+        "icon": "building",
+        "insight": "Pour vendre un bien immobilier, vous devez détenir une licence valide. Une profession entière est réglementée et protégée — parce qu'elle l'a exigé."
+      },
+      {
+        "id": "lawyer",
+        "profession": "Avocats",
+        "icon": "scale",
+        "insight": "Les conseils juridiques et la représentation sont réservés exclusivement aux avocats inscrits au barreau. La profession juridique n'a jamais transigé sur ce point."
+      },
+      {
+        "id": "electrician",
+        "profession": "Électriciens",
+        "icon": "bolt",
+        "insight": "Les travaux électriques sur les bâtiments nécessitent un électricien certifié. La sécurité et la responsabilité professionnelle sont inscrites dans la loi — pourquoi pas les nôtres ?"
+      },
+      {
+        "id": "restaurant",
+        "profession": "Restaurateurs",
+        "icon": "utensils",
+        "insight": "Exploiter un restaurant nécessite des licences de sécurité alimentaire et des certifications sanitaires. Même l'industrie alimentaire a plus de protection professionnelle que nous."
+      }
+    ]
+  },
+  "whyNow": {
+    "eyebrow": "Urgence",
+    "title": "Pourquoi Nous Devons Agir — Et Pourquoi Maintenant",
+    "paragraphs": [
+      "Nous devons être pragmatiques, comme d'autres catégories professionnelles l'ont été avant nous. Cessons d'être passifs face au récit de comment le monde numérique devrait évoluer, et cessons de tenir pour acquis que les grandes technologies ou la grande finance doivent triompher — comme si c'était leur dû.",
+      "L'économie doit servir les personnes, et l'IA est un outil extraordinaire dont la valeur pour l'humanité est indéniable. Mais ce n'est qu'un moyen, pas une fin — et certainement pas quelque chose à poursuivre pour lui-même, à tout prix, simplement parce qu'il domine notre pensée et oriente tous nos jugements, ou parce qu'il semble nous mener vers l'avenir.",
+      "C'est nous qui choisissons comment orienter la société vers l'avenir — avec plus d'ancrage humain et moins de science-fiction.",
+      "Les développeurs n'ont jamais lutté pour protéger leurs emplois parce que, jusqu'à récemment, il n'y avait pas de menace existentielle. La culture de l'open source, la philosophie d'internet libre, la notion romantique que le code appartient à tout le monde — ces idéaux nous ont collectivement rendus complacents.",
+      "Aujourd'hui, l'ensemble de l'industrie IT est dans une période de perturbation massive. La sous-traitance a décimé des équipes entières. L'IA a démocratisé la création sans la professionnaliser. Et nous opérons toujours dans un vide juridique sans lois protectrices pour nos moyens de subsistance.",
+      "Je reconnais ouvertement que ce mouvement va à l'encontre de la philosophie du code ouvert et de la liberté derrière l'informatique. Je lutterai seul si nécessaire. Mais l'alternative est d'assister au déplacement d'une génération entière de professionnels numériques européens — sans qu'une seule loi ait jamais été écrite pour les protéger."
+    ]
+  },
+  "communityVoice": {
+    "eyebrow": "Réponse de la Communauté",
+    "title": "Ce que Dit la Communauté",
+    "paragraphs": [
+      "L'idée est intéressante. Points clés que je vois : arrêter de défendre aveuglément les intérêts de ceux qui exploitent les travailleurs IT juste pour permettre le job-hopping, et au lieu de cela faire comme d'autres l'ont fait — créer une licence, comme les chauffeurs de taxi, une catégorie qui a décidé de s'exprimer et a réellement obtenu quelque chose, plutôt que de défendre naïvement les marchés libres. Développer une fierté professionnelle au lieu d'écrire simplement des commentaires négatifs sur chaque proposition.",
+      "Ancrer ce que nous créons plutôt que de se rendre à la médiocrité de l'IA qui semble envahir même les esprits humains — des personnes qui commencent maintenant à défendre l'IA de la même façon qu'elles défendaient autrefois le capitalisme ou l'idée que les entrepreneurs peuvent faire ce qu'ils veulent.",
+      "Mais êtes-vous capable de mener à bien un tel projet ? Rédigez-vous un manifeste initial à présenter dans différentes communautés ? Vous devez également fournir des garanties plus solides. Cherchez-vous des collaborateurs capables, plus expérimentés en ces matières, pour donner au projet un cadre adéquat ?"
+    ],
+    "attribution": "Membre de la Communauté",
+    "context": "Traduit de l'italien — Réponse partagée dans la discussion de la communauté DCL"
+  },
+  "cta": {
+    "eyebrow": "Passez à l'Action",
+    "title": "Ce Mouvement a Besoin de Vous",
+    "description": "Rejoignez la communauté Discord pour discuter, débattre et construire le cadre politique et juridique de la Digital Creation License. Chaque voix compte. Chaque professionnel numérique européen est nécessaire.",
+    "discordUrl": "https://discord.gg/hFKZK7yhg",
+    "primary": "Rejoindre le Discord",
+    "disclaimer": "Il s'agit d'une initiative politique communautaire, ouverte à tous les citoyens européens qui croient en la protection du travail numérique professionnel."
+  },
+  "footer": {
+    "brand": "DCL Movement",
+    "tagline": "Protéger les Créateurs Numériques Européens",
+    "navGroups": [
+      {
+        "title": "Le Mouvement",
+        "links": [
+          { "label": "Le Problème", "href": "#problem" },
+          { "label": "La Solution", "href": "#solution" },
+          { "label": "Comment Ça Marche", "href": "#how-it-works" },
+          { "label": "Précédents", "href": "#comparison" }
+        ]
+      },
+      {
+        "title": "Communauté",
+        "links": [
+          { "label": "Rejoindre Discord", "href": "https://discord.gg/hFKZK7yhg" },
+          { "label": "Pourquoi Maintenant ?", "href": "#why-now" }
+        ]
+      }
+    ],
+    "legal": "© 2026 Digital Creator License Movement. Une initiative politique pour les citoyens européens.",
+    "disclaimer": "Ce site représente un manifeste politique et une initiative citoyenne. Il n'est affilié à aucune institution de l'Union Européenne."
+  }
+}

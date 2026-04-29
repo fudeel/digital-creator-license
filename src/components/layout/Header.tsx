@@ -1,21 +1,32 @@
-// src/components/layout/Header.tsx
 import Link from 'next/link';
 import MobileMenuToggle from './MobileMenuToggle';
-import type { Translations } from '@/utils/localization';
+import LanguageSwitcher from '@/components/ui/LanguageSwitcher';
+import type { Translations, Locale } from '@/utils/localization';
 
 interface HeaderProps {
   t: Translations['nav'];
+  locale: Locale;
+  onLocaleChange: (locale: Locale) => void;
 }
 
-export default function Header({ t }: HeaderProps) {
+export default function Header({ t, locale, onLocaleChange }: HeaderProps) {
   return (
     <header className="sticky top-0 z-50 bg-[#0d1b2a]/95 backdrop-blur border-b border-white/10">
       <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="flex items-center justify-between h-16">
           <NavBrand brand={t.brand} />
           <DesktopNav links={t.links} />
-          <DesktopCta label={t.cta} href={t.ctaUrl} />
-          <MobileMenuToggle links={t.links} cta={t.cta} ctaUrl={t.ctaUrl} />
+          <div className="hidden md:flex items-center gap-3">
+            <LanguageSwitcher locale={locale} onChange={onLocaleChange} />
+            <DesktopCta label={t.cta} href={t.ctaUrl} />
+          </div>
+          <MobileMenuToggle
+            links={t.links}
+            cta={t.cta}
+            ctaUrl={t.ctaUrl}
+            locale={locale}
+            onLocaleChange={onLocaleChange}
+          />
         </div>
       </div>
     </header>
@@ -57,7 +68,7 @@ function DesktopCta({ label, href }: { label: string; href: string }) {
       href={href}
       target="_blank"
       rel="noopener noreferrer"
-      className="hidden md:inline-flex items-center px-5 py-2 text-sm font-semibold bg-[#0038a8] text-white rounded-xl hover:bg-[#0047c8] active:scale-95 transition-all"
+      className="inline-flex items-center px-5 py-2 text-sm font-semibold bg-[#0038a8] text-white rounded-xl hover:bg-[#0047c8] active:scale-95 transition-all"
     >
       {label}
     </a>
